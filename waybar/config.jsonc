@@ -17,8 +17,8 @@
     "modules-left": [
 		"clock",
 		"network", 
-		"bluetooth",
-		"hyprland/window"
+		"bluetooth"
+		// "hyprland/window"
 	],
     "modules-center": [
 		"custom/rofi",

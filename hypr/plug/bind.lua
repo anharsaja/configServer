@@ -41,6 +41,9 @@ for i = 1, 10 do
 	hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
 	hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
+hl.bind("SUPER + ALT + RIGHT ", hl.dsp.window.move({ workspace = "r+1" }))
+hl.bind("SUPER + ALT + LEFT ", hl.dsp.window.move({ workspace = "r-1" }))
+
 
 -- Example special workspace (scratchpad)
 hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))
